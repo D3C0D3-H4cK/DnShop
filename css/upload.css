@@ -1,0 +1,22 @@
+form{
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px 10px;
+    border: 1px solid rgb(255, 255, 255);
+    margin: auto;
+    width: 300px;
+    margin-top: 25vh;
+    display: grid;
+    justify-items: center;
+}
+form input[type=text]{
+
+    border: 1px solid rgba(125, 125, 125, 0.553);
+    width: 250px;
+    height: 25px;
+   margin: 5px;
+
+ 
+   
+
+}
