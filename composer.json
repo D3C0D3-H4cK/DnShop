@@ -1,0 +1,12 @@
+{
+    "name": "dnshop/dnshop",
+    "description": "DnShop - Tienda de bolsos con carrito y pasarela de pagos en MongoDB",
+    "require": {
+        "mongodb/mongodb": "^2.3"
+    },
+    "authors": [
+        {
+            "name": "DnShop"
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+.container-products .product a{
+    text-align: center;
+    font-size: 20px;
+    width: 300px;
+    text-decoration: none;
+    color: black;
+   
+   
+}
+.container-products.product a span{
+    text-align: center;
+    font-size: 15px;
+    width: 300px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+   
+   
+}
+
+.container-products .product .btn-comprar{
+  
+background-color: rgb(0, 0, 0);
+height: 30px;
+border-radius: 20px;
+line-height: 30px;
+}
+.container-products .product a span {
+    text-align: center;
+    font-size: 15px;
+    width: 300px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+
+.container-products .product .btn-comprar-a{
+    color: white;
+    font-size: 15px;
+}
+
+
+.container-products .product img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+ }
+.container-products .product {
+    width: 200px;
+    height: 350px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 0px;
+    border: 1px transparent solid;
+    margin: 20px;
+    overflow-y: hidden; }
+
+
+    .container-products .product:hover {
+    border: 1px black solid;
+     }
+
+     @media (max-width: 1200px){
+        .container-products {
+            width: auto;
+            
+        }
+        h1.secciones {
+
+            width: 90%;
+             }
+       }
+     @media (max-width: 985px){
+     .container-products .product a .letters {
+         height: 0px;
+     }
+    }
+
+    @media (max-width: 565px){
+        .container-products .product {
+        
+            border: 1px black solid;
+     
+        }
+        
+        
+       }
